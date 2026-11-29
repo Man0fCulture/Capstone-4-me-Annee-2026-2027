@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GameDesignDocument/Art/Art-Direction.md",
+                "file": "GameDesignDocument/Gameplay/Combos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Art-Direction"
+              "title": "Combos"
             }
           }
         ]
@@ -190,8 +190,11 @@
   },
   "active": "ac30ca48138abf3c",
   "lastOpenFiles": [
-    "GameDesignDocument/Art/Audio.md",
+    "GameDesignDocument/Gameplay/Combat-Architecture.md",
+    "GameDesignDocument/Story/Setting-and-Narrative.md",
+    "GameDesignDocument/Story/Chapter-1.md",
     "GameDesignDocument/Art/Art-Direction.md",
+    "GameDesignDocument/Art/Audio.md",
     "GameDesignDocument/Art/Art.md",
     "GameDesignDocument/Planning/Verification.md",
     "GameDesignDocument/Planning/Schedule.md",
@@ -216,9 +219,6 @@
     "GameDesignDocument/Gameplay/Shop-and-Economy.md",
     "GameDesignDocument/Gameplay/Move-Catalogue.md",
     "GameDesignDocument/Gameplay/Stagger.md",
-    "GameDesignDocument/Gameplay/Style.md",
-    "GameDesignDocument/Gameplay/Dodge-and-Health.md",
-    "GameDesignDocument/Gameplay/Special-Move.md",
     "GameDesignDocument/Capstone_GDD_and_Milestone_Sheet.pdf",
     "Sans titre.canvas",
     "GameDesignDocument/Story",
